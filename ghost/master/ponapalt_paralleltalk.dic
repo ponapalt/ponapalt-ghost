@@ -1,29 +1,29 @@
-//// �� ���s����p�X�N���v�g�i\0/\1�̂݁j
-//// ���p��FParallelTalk("0�Ԓ���","1�΂񂵂�ׂ�")
+//// 文 平行喋り用スクリプト（\0/\1のみ）
+//// 利用例：ParallelTalk("0番喋り","1ばんしゃべり")
 ////
-//// v1.0-20031001�F����
-//// v1.1-20031002�F�����ق��̃g�[�N�ɂ��킹��悤�ɑg�ݒ���
+//// v1.0-20031001：初版
+//// v1.1-20031002：長いほうのトークにあわせるように組み直し
 
-//**********����͗��p��ł��B�S�[�X�g�ɑg�ݍ��ޏꍇ�͕s�v�ł�**********
+//**********これは利用例です。ゴーストに組み込む場合は不要です**********
 //
 //OnParallelTalk
 //{
-//	"\0\s[5]\1\s[10]\_s�����̔錍�́A\_s\w9"
+//	"\0\s[5]\1\s[10]\_s成功の秘訣は、\_s\w9"
 //	--
-//	ParallelTalk("%ms�Ɩ����ςݏd�˂���K�ł���ˁI","%ITkeyperson�Ɍ��K�����Ƃ��B")
+//	ParallelTalk("%msと毎日積み重ねる練習ですよね！","%ITkeypersonに見習うことだ。")
 //	--
-//	"\w9\w9\0\n\s[4]����H"
+//	"\w9\w9\0\n\s[4]あれ？"
 //}
 
 
-//**********ParallelTalk���C��**********
+//**********ParallelTalkメイン**********
 
 ParallelTalk
 {
 	_sakuralen = STRLEN(_argv[0])
 	_kerolen = STRLEN(_argv[1])
 	
-	//sakura��/kero������̎�
+	//sakura側/kero側が空の時
 	if _sakuralen == 0
 	{
 		"\1" + _argv[1]
@@ -35,14 +35,14 @@ ParallelTalk
 		return
 	}
 	
-	//�ǂ������������V���N���^�O�Ŏn���ł���
+	//どっちも同じ＝シンクロタグで始末できる
 	if _argv[0] == _argv[1]
 	{
 		"\_s" + _argv[0] + "\_s"
 		return
 	}
 	
-	//�����ق��ɂ��킹��
+	//長いほうにあわせる
 	_n = _sakuralen
 	_shortlen = _kerolen
 	_longstr = _argv[0]
@@ -63,7 +63,7 @@ ParallelTalk
 	_shortlastpos = 0
 	_outstr = _longidentifier
 	
-	//�������؂�o���ĂȂ��ł���
+	//少しずつ切り出してつないでいく
 	for _i = 1; _i <= _n; _i++
 	{
 		_longpos = _i - 1

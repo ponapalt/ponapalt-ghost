@@ -1,5 +1,5 @@
-charset, Shift_JIS
+charset,UTF-8
 type,ghost
-name,‚Æ‚ç‚Ô‚é™‚Î‚®‚Æ‚ç‚Á‚­
+name,ã¨ã‚‰ã¶ã‚‹â˜†ã°ãã¨ã‚‰ã£ã
 directory,ponapalt
 balloon.directory,niseSSP_verHa

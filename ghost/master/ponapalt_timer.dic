@@ -1,11 +1,11 @@
-//---- ƒ^ƒCƒ}[ -------------------------------------------------------------------
+//---- ã‚¿ã‚¤ãƒãƒ¼ -------------------------------------------------------------------
 ChoiceTimer
 {
-	"\0\s[5]\![raise,OnStopMusic]ŠÔ‚ª—ˆ‚½‚çA‚¨’m‚ç‚¹‚µ‚Ü‚·B\n\n[half]\w5\1\s[10]‚¨‚¨‚´‚Á‚Ï‚¾‚¯‚Ç‚ËB\w5\0/
-	\![*]\q[%(MENUITEM('1•ªƒ^ƒCƒ}[')),OnTimer1minute]\n/
-	\![*]\q[%(MENUITEM('3•ªƒ^ƒCƒ}[')),OnTimer3minute]\n/
-	\![*]\q[%(MENUITEM('5•ªƒ^ƒCƒ}[')),OnTimer5minute]\n/
-	\![*]\q[%(MENUITEM('‚È‚ñ‚Å‚à‚È‚¢')),ChoiceCancel]\e"
+	"\0\s[5]\![raise,OnStopMusic]æ™‚é–“ãŒæ¥ãŸã‚‰ã€ãŠçŸ¥ã‚‰ã›ã—ã¾ã™ã€‚\n\n[half]\w5\1\s[10]ãŠãŠã–ã£ã±ã ã‘ã©ã­ã€‚\w5\0/
+	\![*]\q[%(MENUITEM('1åˆ†ã‚¿ã‚¤ãƒãƒ¼')),OnTimer1minute]\n/
+	\![*]\q[%(MENUITEM('3åˆ†ã‚¿ã‚¤ãƒãƒ¼')),OnTimer3minute]\n/
+	\![*]\q[%(MENUITEM('5åˆ†ã‚¿ã‚¤ãƒãƒ¼')),OnTimer5minute]\n/
+	\![*]\q[%(MENUITEM('ãªã‚“ã§ã‚‚ãªã„')),ChoiceCancel]\e"
 }
 
 OnTimer1minute
@@ -13,7 +13,7 @@ OnTimer1minute
 	Timerminute = 60
 	Timermode = 1
 	Startingtime = systemuptime
-	"\0\s[0]‚¦[‚ÆA1•ª‚¾‚ËB\w9\w9\s[5]‚í‚©‚è‚Ü‚µ‚½‚ÁB\e"
+	"\0\s[0]ãˆãƒ¼ã¨ã€1åˆ†ã ã­ã€‚\w9\w9\s[5]ã‚ã‹ã‚Šã¾ã—ãŸã£ã€‚\e"
 }
 
 OnTimer3minute
@@ -21,7 +21,7 @@ OnTimer3minute
 	Timerminute = 180
 	Timermode = 1
 	Startingtime = systemuptime
-	"\0\s[0]‚¦[‚ÆA3•ª‚¾‚ËB\w9\w9\s[5]‚í‚©‚è‚Ü‚µ‚½B\e"
+	"\0\s[0]ãˆãƒ¼ã¨ã€3åˆ†ã ã­ã€‚\w9\w9\s[5]ã‚ã‹ã‚Šã¾ã—ãŸã€‚\e"
 }
 
 OnTimer5minute
@@ -29,11 +29,11 @@ OnTimer5minute
 	Timerminute = 300
 	Timermode = 1
 	Startingtime = systemuptime
-	"\0\s[0]‚¦[‚ÆA5•ª‚¾‚ËB\w9\w9\s[5]‚í‚©‚è‚Ü‚µ‚½B\e"
+	"\0\s[0]ãˆãƒ¼ã¨ã€5åˆ†ã ã­ã€‚\w9\w9\s[5]ã‚ã‹ã‚Šã¾ã—ãŸã€‚\e"
 }
 
 
-//ƒ^ƒCƒ}[ˆ—
+//ã‚¿ã‚¤ãƒãƒ¼å‡¦ç†
 OnTimercount
 {
 	Endtime = systemuptime - Startingtime
@@ -41,6 +41,6 @@ OnTimercount
 	{
 		Timermode = 0
 		FUNCTIONEX("saori/mciaudior.dll", "load", "mp3/ChaimG@16.wav")
-		"\0\t\![raise,OnPlayMusic]\s[5]‚Í‚¢AŠÔ‚¾‚æ[I\e"
+		"\0\t\![raise,OnPlayMusic]\s[5]ã¯ã„ã€æ™‚é–“ã ã‚ˆãƒ¼ï¼\e"
 	}
 }

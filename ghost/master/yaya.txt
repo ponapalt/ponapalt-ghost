@@ -1,44 +1,44 @@
-///////// •¶@ƒS[ƒXƒgƒeƒ“ƒvƒŒ[ƒg
-///////// aya.txt (İ’èƒtƒ@ƒCƒ‹)
+///////// æ–‡ã€€ã‚´ãƒ¼ã‚¹ãƒˆãƒ†ãƒ³ãƒ—ãƒ¬ãƒ¼ãƒˆ
+///////// aya.txt (è¨­å®šãƒ•ã‚¡ã‚¤ãƒ«)
 ///////// copyright (C) 2002 umeici.
 
-//---- •¶šƒR[ƒh -------------------------------------------------------
-charset.dic, Shift_JIS
+//---- æ–‡å­—ã‚³ãƒ¼ãƒ‰ -------------------------------------------------------
+charset.dic, UTF-8
 charset.output, UTF-8
 charset.file, Shift_JIS
 charset.save, UTF-8
 charset.save.old, Shift_JIS
 charset.extension, Shift_JIS
 
-//---- ƒVƒXƒeƒ€«‘ -------------------------------------------------------
-include, system_config.txt		// YAYA:İ’è«‘B•K‚¸Å‰‚Éw’è‚·‚é‚±‚ÆB
-include, lilith_config.txt		// YAYA:İ’è«‘B•K‚¸Å‰‚Éw’è‚·‚é‚±‚ÆB
+//---- ã‚·ã‚¹ãƒ†ãƒ è¾æ›¸ -------------------------------------------------------
+include, system_config.txt		// YAYA:è¨­å®šè¾æ›¸ã€‚å¿…ãšæœ€åˆã«æŒ‡å®šã™ã‚‹ã“ã¨ã€‚
+include, lilith_config.txt		// YAYA:è¨­å®šè¾æ›¸ã€‚å¿…ãšæœ€åˆã«æŒ‡å®šã™ã‚‹ã“ã¨ã€‚
 
-//---- ƒS[ƒXƒg ---------------------------------------------------------------------
-dic, yaya_homeurl.txt		// ƒlƒbƒgƒ[ƒNXV«‘
-dic, ponapalt_word.dic		// ’PŒê«‘
-dic, ponapalt_string.dic		// •¶š—ñƒŠƒ\[ƒX«‘
-dic, ponapalt_aitalk.dic		// ƒ‰ƒ“ƒ_ƒ€ƒg[ƒN«‘
-dic, ponapalt_bootend.dic	// ‹N“®/I—¹ƒg[ƒN«‘
-dic, ponapalt_ghostchange.dic	// Ø‚è‘Ö‚¦ƒg[ƒN«‘
-dic, ponapalt_communicate.dic	// ƒRƒ~ƒ…ƒjƒP[ƒg«‘
-dic, ponapalt_mouse.dic		// ƒ}ƒEƒX“ü—ÍŠÖ˜A«‘
-dic, ponapalt_menu.dic		// ƒƒjƒ…[ˆ—«‘
-dic, ponapalt_aprication.dic	// ”Ä—pƒAƒvƒŠƒP[ƒVƒ‡ƒ“/‚Ç‚è‚Ó/‚«‚Ì‚±«‘
-dic, ponapalt_etc.dic		// íX‚ÌƒCƒxƒ“ƒg«‘
-dic, ponapalt_works.dic		// ‚¨d–«‘
-dic, ponapalt_know_a_name.dic	// –¼‘O“ü—Í«‘
-dic, ponapalt_timer.dic 		// ƒ^ƒCƒ}[ˆ—«‘
-dic, ponapalt_birthday.dic	// ’a¶“úK“¾«‘iby@‚±[‚«j
-dic, ponapalt_date_function.dic	// Šú“úŠÖŒW‚ÌŠÖ”«‘iby@‘å·—Ñ‚ç‚¢‚·j
-dic, ponapalt_greeting.dic	// ˆ¥A«‘iby@‘å·—Ñ‚ç‚¢‚·j
-dic, ponapalt_paralleltalk.dic	// •½s’‚è—pƒXƒNƒŠƒvƒgiby@Ponapaltj
+//---- ã‚´ãƒ¼ã‚¹ãƒˆ ---------------------------------------------------------------------
+dic, yaya_homeurl.txt		// ãƒãƒƒãƒˆãƒ¯ãƒ¼ã‚¯æ›´æ–°è¾æ›¸
+dic, ponapalt_word.dic		// å˜èªè¾æ›¸
+dic, ponapalt_string.dic		// æ–‡å­—åˆ—ãƒªã‚½ãƒ¼ã‚¹è¾æ›¸
+dic, ponapalt_aitalk.dic		// ãƒ©ãƒ³ãƒ€ãƒ ãƒˆãƒ¼ã‚¯è¾æ›¸
+dic, ponapalt_bootend.dic	// èµ·å‹•/çµ‚äº†ãƒˆãƒ¼ã‚¯è¾æ›¸
+dic, ponapalt_ghostchange.dic	// åˆ‡ã‚Šæ›¿ãˆãƒˆãƒ¼ã‚¯è¾æ›¸
+dic, ponapalt_communicate.dic	// ã‚³ãƒŸãƒ¥ãƒ‹ã‚±ãƒ¼ãƒˆè¾æ›¸
+dic, ponapalt_mouse.dic		// ãƒã‚¦ã‚¹å…¥åŠ›é–¢é€£è¾æ›¸
+dic, ponapalt_menu.dic		// ãƒ¡ãƒ‹ãƒ¥ãƒ¼å‡¦ç†è¾æ›¸
+dic, ponapalt_aprication.dic	// æ±ç”¨ã‚¢ãƒ—ãƒªã‚±ãƒ¼ã‚·ãƒ§ãƒ³/ã©ã‚Šãµ/ãã®ã“è¾æ›¸
+dic, ponapalt_etc.dic		// ç¨®ã€…ã®ã‚¤ãƒ™ãƒ³ãƒˆè¾æ›¸
+dic, ponapalt_works.dic		// ãŠä»•äº‹è¾æ›¸
+dic, ponapalt_know_a_name.dic	// åå‰å…¥åŠ›è¾æ›¸
+dic, ponapalt_timer.dic 		// ã‚¿ã‚¤ãƒãƒ¼å‡¦ç†è¾æ›¸
+dic, ponapalt_birthday.dic	// èª•ç”Ÿæ—¥ç¿’å¾—è¾æ›¸ï¼ˆbyã€€ã“ãƒ¼ãæ°ï¼‰
+dic, ponapalt_date_function.dic	// æœŸæ—¥é–¢ä¿‚ã®é–¢æ•°è¾æ›¸ï¼ˆbyã€€å¤§ç››æ—ã‚‰ã„ã™æ°ï¼‰
+dic, ponapalt_greeting.dic	// æŒ¨æ‹¶è¾æ›¸ï¼ˆbyã€€å¤§ç››æ—ã‚‰ã„ã™æ°ï¼‰
+dic, ponapalt_paralleltalk.dic	// å¹³è¡Œå–‹ã‚Šç”¨ã‚¹ã‚¯ãƒªãƒ—ãƒˆï¼ˆbyã€€Ponapaltæ°ï¼‰
 
-//---- ÀsƒƒO -------------------------------------------------------------------------
-// log, ayame.log		// ÀsƒƒO‚ğayame.log‚É‹L˜^‚µ‚Ü‚·BŠJ”­‚É‚Í‹L˜^‚µ‚Ä‚¨‚¢‚½‚Ù‚¤‚ª—Ç‚¢‚Å‚·B
+//---- å®Ÿè¡Œãƒ­ã‚° -------------------------------------------------------------------------
+// log, ayame.log		// å®Ÿè¡Œãƒ­ã‚°ã‚’ayame.logã«è¨˜éŒ²ã—ã¾ã™ã€‚é–‹ç™ºæ™‚ã«ã¯è¨˜éŒ²ã—ã¦ãŠã„ãŸã»ã†ãŒè‰¯ã„ã§ã™ã€‚
 
-//---- ƒZ[ƒuƒtƒ@ƒCƒ‹ˆÃ†‰» -------------------------------------------------------------
-// on‚É‚·‚é‚ÆƒZ[ƒuƒtƒ@ƒCƒ‹‚ğˆÃ†‰»‚µ‚Ü‚·B
-// ’ˆÓIˆê“xon‚É‚·‚é‚Æoff‚É‚µ‚Ä‚àƒZ[ƒuƒtƒ@ƒCƒ‹‚ğíœ‚·‚é‚Ü‚ÅˆÃ†‰»‚Ì‚Ü‚Ü‚É‚È‚è‚Ü‚·I
+//---- ã‚»ãƒ¼ãƒ–ãƒ•ã‚¡ã‚¤ãƒ«æš—å·åŒ– -------------------------------------------------------------
+// onã«ã™ã‚‹ã¨ã‚»ãƒ¼ãƒ–ãƒ•ã‚¡ã‚¤ãƒ«ã‚’æš—å·åŒ–ã—ã¾ã™ã€‚
+// æ³¨æ„ï¼ä¸€åº¦onã«ã™ã‚‹ã¨offã«ã—ã¦ã‚‚ã‚»ãƒ¼ãƒ–ãƒ•ã‚¡ã‚¤ãƒ«ã‚’å‰Šé™¤ã™ã‚‹ã¾ã§æš—å·åŒ–ã®ã¾ã¾ã«ãªã‚Šã¾ã™ï¼
 // save.encode,on
 

@@ -1,8 +1,10 @@
+charset,UTF-8
+readme.charset,UTF-8
 type,balloon
-name,‹USSPƒoƒ‹[ƒ“
+name,å½SSPãƒãƒ«ãƒ¼ãƒ³
 id,niseSSP_verHa
 craftman,Happen
-craftmanw,‚Í‚Á‚Õ‚ñ
+craftmanw,ã¯ã£ã·ã‚“
 craftmanurl,http://www.iris.dti.ne.jp/~brook/happen/
 
 origin.x,23
@@ -16,7 +18,7 @@ validrect.bottom,-12
 wordwrappoint.x,-30
 wordwrappoint.y,0
 
-font.name,‚l‚r ƒSƒVƒbƒN
+font.name,ï¼­ï¼³ ã‚´ã‚·ãƒƒã‚¯
 font.height,12
 font.color.r,55
 font.color.g,55

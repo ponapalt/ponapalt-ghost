@@ -1,102 +1,102 @@
-//---- –¼‘O‚ğ‹³‚¦‚é -------------------------------------------------------------------
+//---- åå‰ã‚’æ•™ãˆã‚‹ -------------------------------------------------------------------
 OnInputUsername
 {
 	inputted_name = reference[0]
 	if inputted_name == ""
 	{
-		"\0\s[0]“ü—Íƒ~ƒXH\w5\n‚à‚¤ˆê‰ñA‚¨Šè‚¢‚µ‚Ü‚·I\![open,inputbox,OnInputUsername,-1]\e"
+		"\0\s[0]å…¥åŠ›ãƒŸã‚¹ï¼Ÿ\w5\nã‚‚ã†ä¸€å›ã€ãŠé¡˜ã„ã—ã¾ã™ï¼\![open,inputbox,OnInputUsername,-1]\e"
 	}
 	else
 	{
 		"/
-		\0\s[0]‚æ‚Ñ‚©‚½‚ÍA‚Ç‚¤‚·‚é‚ÌH\n\n[half]/
-		\![*]\q[%(MENUITEM('‚³‚ñ')),Oninputted_name1]\n/
-		\![*]\q[%(MENUITEM('‚¨ŒZ‚¿‚á‚ñ')),Oninputted_name2]\n/
-		\![*]\q[%(MENUITEM('‚¨o‚¿‚á‚ñ')),Oninputted_name3]\n/
-		\![*]\q[%(MENUITEM('•ê‚³‚Ü')),Oninputted_name4]\n/
-		\![*]\q[%(MENUITEM('ŒÄ‚ÑÌ‚Ä‚Å‚¢‚¢‚æ')),Oninputted_name5]\e"
+		\0\s[0]ã‚ˆã³ã‹ãŸã¯ã€ã©ã†ã™ã‚‹ã®ï¼Ÿ\n\n[half]/
+		\![*]\q[%(MENUITEM('ã•ã‚“')),Oninputted_name1]\n/
+		\![*]\q[%(MENUITEM('ãŠå…„ã¡ã‚ƒã‚“')),Oninputted_name2]\n/
+		\![*]\q[%(MENUITEM('ãŠå§‰ã¡ã‚ƒã‚“')),Oninputted_name3]\n/
+		\![*]\q[%(MENUITEM('æ¯ã•ã¾')),Oninputted_name4]\n/
+		\![*]\q[%(MENUITEM('å‘¼ã³æ¨ã¦ã§ã„ã„ã‚ˆ')),Oninputted_name5]\e"
 	}
 }
 
-//‚¿‚á‚ñ
+//ã¡ã‚ƒã‚“
 Oninputted_name1
 {
 	"/
-	\0\s[0]u%inputted_name‚³‚ñv‚Å‚¢‚¢H\n\n[half]/
-	\![*]\q[%(MENUITEM('‚¢‚¢‚æ')),Oninputted_name1_determination]\n/
-	\![*]\q[%(MENUITEM('‚Ü‚¿‚ª‚¢')),ChoiceUsernameEntry]\n/
-	\![*]\q[%(MENUITEM('‚â‚Á‚Ï‚è‚â‚ß‚½')),ChoiceCancel]\e"
+	\0\s[0]ã€Œ%inputted_nameã•ã‚“ã€ã§ã„ã„ï¼Ÿ\n\n[half]/
+	\![*]\q[%(MENUITEM('ã„ã„ã‚ˆ')),Oninputted_name1_determination]\n/
+	\![*]\q[%(MENUITEM('ã¾ã¡ãŒã„')),ChoiceUsernameEntry]\n/
+	\![*]\q[%(MENUITEM('ã‚„ã£ã±ã‚Šã‚„ã‚ãŸ')),ChoiceCancel]\e"
 }
 
 Oninputted_name1_determination
 {
-	username = "%inputted_name‚³‚ñ"
-	"\0\s[5]‚¶‚á‚ ‚±‚ê‚©‚çA\w5%username‚Á‚ÄŒÄ‚Ô‚ËB\e"
+	username = "%inputted_nameã•ã‚“"
+	"\0\s[5]ã˜ã‚ƒã‚ã“ã‚Œã‹ã‚‰ã€\w5%usernameã£ã¦å‘¼ã¶ã­ã€‚\e"
 }
 
 
-//‚³‚ñ
+//ã•ã‚“
 Oninputted_name2
 {
 	"/
-	\0\s[0]u%inputted_name‚¨ŒZ‚¿‚á‚ñv‚Å‚¢‚¢H\n\n[half]/
-	\![*]\q[%(MENUITEM('‚¢‚¢‚æ')),Oninputted_name2_determination]\n/
-	\![*]\q[%(MENUITEM('‚Ü‚¿‚ª‚¢')),ChoiceUsernameEntry]\n/
-	\![*]\q[%(MENUITEM('‚â‚Á‚Ï‚è‚â‚ß‚½')),ChoiceCancel]\e"
+	\0\s[0]ã€Œ%inputted_nameãŠå…„ã¡ã‚ƒã‚“ã€ã§ã„ã„ï¼Ÿ\n\n[half]/
+	\![*]\q[%(MENUITEM('ã„ã„ã‚ˆ')),Oninputted_name2_determination]\n/
+	\![*]\q[%(MENUITEM('ã¾ã¡ãŒã„')),ChoiceUsernameEntry]\n/
+	\![*]\q[%(MENUITEM('ã‚„ã£ã±ã‚Šã‚„ã‚ãŸ')),ChoiceCancel]\e"
 }
 
 Oninputted_name2_determination
 {
-	username = "%inputted_name‚¨ŒZ‚¿‚á‚ñ"
-	"\0\s[5]‚¶‚á‚ ‚±‚ê‚©‚çA\w5%username‚Á‚ÄŒÄ‚Ô‚ËB\e"
+	username = "%inputted_nameãŠå…„ã¡ã‚ƒã‚“"
+	"\0\s[5]ã˜ã‚ƒã‚ã“ã‚Œã‹ã‚‰ã€\w5%usernameã£ã¦å‘¼ã¶ã­ã€‚\e"
 }
 
 
-//‚¨ŒZ‚³‚ñ
+//ãŠå…„ã•ã‚“
 Oninputted_name3
 {
 	"/
-	\0\s[0]u%inputted_name‚¨o‚¿‚á‚ñv‚Å‚¢‚¢H\n\n[half]/
-	\![*]\q[%(MENUITEM('‚¢‚¢‚æ')),Oninputted_name3_determination]\n/
-	\![*]\q[%(MENUITEM('‚Ü‚¿‚ª‚¢')),ChoiceUsernameEntry]\n/
-	\![*]\q[%(MENUITEM('‚â‚Á‚Ï‚è‚â‚ß‚½')),ChoiceCancel]\e"
+	\0\s[0]ã€Œ%inputted_nameãŠå§‰ã¡ã‚ƒã‚“ã€ã§ã„ã„ï¼Ÿ\n\n[half]/
+	\![*]\q[%(MENUITEM('ã„ã„ã‚ˆ')),Oninputted_name3_determination]\n/
+	\![*]\q[%(MENUITEM('ã¾ã¡ãŒã„')),ChoiceUsernameEntry]\n/
+	\![*]\q[%(MENUITEM('ã‚„ã£ã±ã‚Šã‚„ã‚ãŸ')),ChoiceCancel]\e"
 }
 
 Oninputted_name3_determination
 {
-	username = "%inputted_name‚¨o‚¿‚á‚ñ"
-	"\0\s[5]‚¶‚á‚ ‚±‚ê‚©‚çA\w5%username‚Á‚ÄŒÄ‚Ô‚ËB\e"
+	username = "%inputted_nameãŠå§‰ã¡ã‚ƒã‚“"
+	"\0\s[5]ã˜ã‚ƒã‚ã“ã‚Œã‹ã‚‰ã€\w5%usernameã£ã¦å‘¼ã¶ã­ã€‚\e"
 }
 
-//‚¨‚¶‚³‚Ü
+//ãŠã˜ã•ã¾
 Oninputted_name4
 {
 	"/
-	\0\s[0]u%inputted_name•ê‚³‚Üv‚Å‚¢‚¢H\n\n[half]/
-	\![*]\q[%(MENUITEM('‚¢‚¢‚æ')),Oninputted_name4_determination]\n/
-	\![*]\q[%(MENUITEM('‚Ü‚¿‚ª‚¢')),ChoiceUsernameEntry]\n/
-	\![*]\q[%(MENUITEM('‚â‚Á‚Ï‚è‚â‚ß‚½')),ChoiceCancel]\e"
+	\0\s[0]ã€Œ%inputted_nameæ¯ã•ã¾ã€ã§ã„ã„ï¼Ÿ\n\n[half]/
+	\![*]\q[%(MENUITEM('ã„ã„ã‚ˆ')),Oninputted_name4_determination]\n/
+	\![*]\q[%(MENUITEM('ã¾ã¡ãŒã„')),ChoiceUsernameEntry]\n/
+	\![*]\q[%(MENUITEM('ã‚„ã£ã±ã‚Šã‚„ã‚ãŸ')),ChoiceCancel]\e"
 }
 
 Oninputted_name4_determination
 {
-	username = "%inputted_name•ê‚³‚Ü"
-	"\0\s[5]‚¶‚á‚ ‚±‚ê‚©‚çA\w5%username‚Á‚ÄŒÄ‚Ô‚ËB\e"
+	username = "%inputted_nameæ¯ã•ã¾"
+	"\0\s[5]ã˜ã‚ƒã‚ã“ã‚Œã‹ã‚‰ã€\w5%usernameã£ã¦å‘¼ã¶ã­ã€‚\e"
 }
 
 
-//ŒÄ‚ÑÌ‚Ä
+//å‘¼ã³æ¨ã¦
 Oninputted_name5
 {
 	"/
-	\0\s[0]u%inputted_namev‚Å‚¢‚¢H\n\n[half]/
-	\![*]\q[%(MENUITEM('‚¢‚¢‚æ')),Oninputted_name5_determination]\n/
-	\![*]\q[%(MENUITEM('‚Ü‚¿‚ª‚¢')),ChoiceUsernameEntry]\n/
-	\![*]\q[%(MENUITEM('‚â‚Á‚Ï‚è‚â‚ß‚½')),ChoiceCancel]\e"
+	\0\s[0]ã€Œ%inputted_nameã€ã§ã„ã„ï¼Ÿ\n\n[half]/
+	\![*]\q[%(MENUITEM('ã„ã„ã‚ˆ')),Oninputted_name5_determination]\n/
+	\![*]\q[%(MENUITEM('ã¾ã¡ãŒã„')),ChoiceUsernameEntry]\n/
+	\![*]\q[%(MENUITEM('ã‚„ã£ã±ã‚Šã‚„ã‚ãŸ')),ChoiceCancel]\e"
 }
 
 Oninputted_name5_determination
 {
 	username = "%inputted_name"
-	"\0\s[5]‚¶‚á‚ ‚±‚ê‚©‚çA\w5%username‚Á‚ÄŒÄ‚Ô‚ËB\e"
+	"\0\s[5]ã˜ã‚ƒã‚ã“ã‚Œã‹ã‚‰ã€\w5%usernameã£ã¦å‘¼ã¶ã­ã€‚\e"
 }

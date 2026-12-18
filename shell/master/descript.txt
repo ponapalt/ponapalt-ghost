@@ -1,8 +1,8 @@
-charset,Shift_JIS
+charset,UTF-8
 type,shell
-name,ƒ}ƒXƒ^[
-sakura.name,Š’·‚½‚ñ
-kero.name,‚Î‚®‚½‚ñ
+name,ãƒã‚¹ã‚¿ãƒ¼
+sakura.name,æ‰€é•·ãŸã‚“
+kero.name,ã°ããŸã‚“
 craftmanw,TJ
 sakura.balloon.offsetx,40
 sakura.balloon.offsety,15

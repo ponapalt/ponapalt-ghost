@@ -1,4 +1,4 @@
-///////// �a�������̓e���v���[�g�iby�@���[�����j
+///////// 誕生日入力テンプレート（by　こーき氏）
 
 //---------------------------------------
 OnInputBirthday
@@ -22,23 +22,23 @@ OnBdArrangement
 	elseif SUBSTR(inputBD, 0, 1) == "8"{userBD = userBD + "8";inputBD = ERASE(inputBD, 0, 1)}
 	elseif SUBSTR(inputBD, 0, 1) == "9"{userBD = userBD + "9";inputBD = ERASE(inputBD, 0, 1)}
 
-	elseif SUBSTR(inputBD, 0, 1) == "�O"{userBD = userBD + "0";inputBD = ERASE(inputBD, 0, 1)}
-	elseif SUBSTR(inputBD, 0, 1) == "�P"{userBD = userBD + "1";inputBD = ERASE(inputBD, 0, 1)}
-	elseif SUBSTR(inputBD, 0, 1) == "�Q"{userBD = userBD + "2";inputBD = ERASE(inputBD, 0, 1)}
-	elseif SUBSTR(inputBD, 0, 1) == "�R"{userBD = userBD + "3";inputBD = ERASE(inputBD, 0, 1)}
-	elseif SUBSTR(inputBD, 0, 1) == "�S"{userBD = userBD + "4";inputBD = ERASE(inputBD, 0, 1)}
-	elseif SUBSTR(inputBD, 0, 1) == "�T"{userBD = userBD + "5";inputBD = ERASE(inputBD, 0, 1)}
-	elseif SUBSTR(inputBD, 0, 1) == "�U"{userBD = userBD + "6";inputBD = ERASE(inputBD, 0, 1)}
-	elseif SUBSTR(inputBD, 0, 1) == "�V"{userBD = userBD + "7";inputBD = ERASE(inputBD, 0, 1)}
-	elseif SUBSTR(inputBD, 0, 1) == "�W"{userBD = userBD + "8";inputBD = ERASE(inputBD, 0, 1)}
-	elseif SUBSTR(inputBD, 0, 1) == "�X"{userBD = userBD + "9";inputBD = ERASE(inputBD, 0, 1)}
+	elseif SUBSTR(inputBD, 0, 1) == "０"{userBD = userBD + "0";inputBD = ERASE(inputBD, 0, 1)}
+	elseif SUBSTR(inputBD, 0, 1) == "１"{userBD = userBD + "1";inputBD = ERASE(inputBD, 0, 1)}
+	elseif SUBSTR(inputBD, 0, 1) == "２"{userBD = userBD + "2";inputBD = ERASE(inputBD, 0, 1)}
+	elseif SUBSTR(inputBD, 0, 1) == "３"{userBD = userBD + "3";inputBD = ERASE(inputBD, 0, 1)}
+	elseif SUBSTR(inputBD, 0, 1) == "４"{userBD = userBD + "4";inputBD = ERASE(inputBD, 0, 1)}
+	elseif SUBSTR(inputBD, 0, 1) == "５"{userBD = userBD + "5";inputBD = ERASE(inputBD, 0, 1)}
+	elseif SUBSTR(inputBD, 0, 1) == "６"{userBD = userBD + "6";inputBD = ERASE(inputBD, 0, 1)}
+	elseif SUBSTR(inputBD, 0, 1) == "７"{userBD = userBD + "7";inputBD = ERASE(inputBD, 0, 1)}
+	elseif SUBSTR(inputBD, 0, 1) == "８"{userBD = userBD + "8";inputBD = ERASE(inputBD, 0, 1)}
+	elseif SUBSTR(inputBD, 0, 1) == "９"{userBD = userBD + "9";inputBD = ERASE(inputBD, 0, 1)}
 
 	elseif SUBSTR(inputBD, 0, 1) == "/" || SUBSTR(inputBD, 0, 1) == "-" || SUBSTR(inputBD, 0, 1) == "," || SUBSTR(inputBD, 0, 1) == "." || SUBSTR(inputBD, 0, 1) == "-"{userBD = userBD + ",";inputBD = ERASE(inputBD, 0, 1)}
-	elseif SUBSTR(inputBD, 0, 1) == "�N" || SUBSTR(inputBD, 0, 1) == "��" || SUBSTR(inputBD, 0, 1) == "�E"{userBD = userBD + ",";inputBD = ERASE(inputBD, 0, 1)}
-	elseif SUBSTR(inputBD, 0, 2) == "�˂�" || SUBSTR(inputBD, 0, 2) == "����"{userBD = userBD + ",";inputBD = ERASE(inputBD, 0, 2)}
+	elseif SUBSTR(inputBD, 0, 1) == "年" || SUBSTR(inputBD, 0, 1) == "月" || SUBSTR(inputBD, 0, 1) == "・"{userBD = userBD + ",";inputBD = ERASE(inputBD, 0, 1)}
+	elseif SUBSTR(inputBD, 0, 2) == "ねん" || SUBSTR(inputBD, 0, 2) == "がつ"{userBD = userBD + ",";inputBD = ERASE(inputBD, 0, 2)}
 
-	elseif SUBSTR(inputBD, 0, 1) == "��"{inputBD = ERASE(inputBD, 0, 1)}
-	elseif SUBSTR(inputBD, 0, 1) == "�ɂ�"{inputBD = ERASE(inputBD, 0, 2)}
+	elseif SUBSTR(inputBD, 0, 1) == "日"{inputBD = ERASE(inputBD, 0, 1)}
+	elseif SUBSTR(inputBD, 0, 1) == "にち"{inputBD = ERASE(inputBD, 0, 2)}
 	else{inputBD = ERASE(inputBD, 0, 1)}
 	--
 	if inputBD != ""
@@ -54,46 +54,46 @@ OnBdArrangement
 		}
 		elseif ARRAYSIZE(userBD) != 3
 		{
-			"\s[0]�������Ȑ����A����Ă܂��񂩁H\e"
+			"\s[0]おかしな数字、入れてませんか？\e"
 		}
 	}
 	--
 	if TOINT(userBD[2]) >= 32 || TOINT(userBD[1]) >= 13
 	{
-		"\s[0]%TOINT(userBD[0])�N%TOINT(userBD[1])��%TOINT(userBD[2])���H\n\s[0]����ȓ��t�A�Ȃ��ł���B\e"
+		"\s[0]%TOINT(userBD[0])年%TOINT(userBD[1])月%TOINT(userBD[2])日？\n\s[0]そんな日付、ないですよ。\e"
 	}
 	elseif TOINT(userBD[2]) >= 31
 	{
 		if TOINT(userBD[1]) == 2 || TOINT(userBD[1]) == 4 || TOINT(userBD[1]) == 6 || TOINT(userBD[1]) == 9 || TOINT(userBD[1]) == 11
 		{
-		"\s[0]%TOINT(userBD[0])�N%TOINT(userBD[1])��%TOINT(userBD[2])���H\n\s[0]����ȓ��t�A�Ȃ��ł���B\e"
+		"\s[0]%TOINT(userBD[0])年%TOINT(userBD[1])月%TOINT(userBD[2])日？\n\s[0]そんな日付、ないですよ。\e"
 		}
 	}
 	elseif TOINT(userBD[2]) >= 30
 	{
 		if TOINT(userBD[1]) == 2
 		{
-		"\s[0]%TOINT(userBD[0])�N%TOINT(userBD[1])��%TOINT(userBD[2])���H\n\s[0]����ȓ��t�A�Ȃ��ł���B\e"
+		"\s[0]%TOINT(userBD[0])年%TOINT(userBD[1])月%TOINT(userBD[2])日？\n\s[0]そんな日付、ないですよ。\e"
 		}
 	}
 	elseif TOINT(userBD[0]) > year
 	{
-		"\s[0]%TOINT(userBD[0])�N%TOINT(userBD[1])��%TOINT(userBD[2])���H\n\s[0]���̓��͂܂��A���ĂȂ��ł��B\e"
+		"\s[0]%TOINT(userBD[0])年%TOINT(userBD[1])月%TOINT(userBD[2])日？\n\s[0]その日はまだ、来てないです。\e"
 	}
 	elseif TOINT(userBD[0]) == year
 	{
 		if TOINT(userBD[1]) > month
 		{
-			"\s[0]%TOINT(userBD[0])�N%TOINT(userBD[1])��%TOINT(userBD[2])���H\n\s[0]���̓��͂܂��A���ĂȂ��ł��B\e"
+			"\s[0]%TOINT(userBD[0])年%TOINT(userBD[1])月%TOINT(userBD[2])日？\n\s[0]その日はまだ、来てないです。\e"
 		}
 		elseif TOINT(userBD[1]) == month
 		{
 			if TOINT(userBD[2]) > day
 			{
-				"%TOINT(userBD[0])�N%TOINT(userBD[1])��%TOINT(userBD[2])���H\n\s[0]���̓��͂܂��A���Ă��Ȃ��ł��B\e"
+				"%TOINT(userBD[0])年%TOINT(userBD[1])月%TOINT(userBD[2])日？\n\s[0]その日はまだ、来ていないです。\e"
 			}
 		}
 	}
 	--
-	"\0\s[6]%TOINT(userBD[0])�N%TOINT(userBD[1])��%TOINT(userBD[2])���ł��ˁB\n\w9�c\w5�c\w5\s[5]�͂��A�o���܂����B\e"
+	"\0\s[6]%TOINT(userBD[0])年%TOINT(userBD[1])月%TOINT(userBD[2])日ですね。\n\w9…\w5…\w5\s[5]はい、覚えました。\e"
 }

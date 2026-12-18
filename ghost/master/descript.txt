@@ -1,14 +1,14 @@
-charset,Shift_JIS
-
-name,‚Æ‚ç‚Ô‚é™‚Î‚®‚Æ‚ç‚Á‚­
+charset,UTF-8
+readme.charset,UTF-8
+name,ã¨ã‚‰ã¶ã‚‹â˜†ã°ãã¨ã‚‰ã£ã
 type,ghost
 
 craftman,MaintenanceShop/Couperin
-craftmanw,®”õ”Ç/‚­[‚Õ‚ç‚ñ
+craftmanw,æ•´å‚™ç­/ããƒ¼ã·ã‚‰ã‚“
 craftmanurl,http://ms.shillest.net/
 
-sakura.name,Š’·‚½‚ñ
-kero.name,‚Î‚®‚½‚ñ
+sakura.name,æ‰€é•·ãŸã‚“
+kero.name,ã°ããŸã‚“
 
 icon,icon.ico
 
