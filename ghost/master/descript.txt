@@ -3,8 +3,8 @@ readme.charset,UTF-8
 name,とらぶる☆ばぐとらっく
 type,ghost
 
-craftman,MaintenanceShop/Couperin
-craftmanw,整備班/くーぷらん
+craftman,[SSPBT/GL06]MaintenanceShop/Couperin
+craftmanw,[SSPBT/GL06]整備班/くーぷらん
 craftmanurl,https://github.com/ponapalt/ponapalt-ghost
 
 sakura.name,所長たん
