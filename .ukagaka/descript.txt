@@ -9,3 +9,4 @@ craftman,MaintenanceShop/Couperin
 craftmanurl,http://ms.shillest.net/
 homeurl,https://ponadocs.shillest.net/ponapalt-ghost/
 languages,Japanese
+tags,all-ages,original,non-human,comedy,fantasy
