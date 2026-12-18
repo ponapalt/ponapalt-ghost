@@ -7,7 +7,7 @@
 
 - 名前（`ghost/master/descript.txt` の `name`）: `とらぶる☆ばぐとらっく`（英題 Trouble BUGTRAQ。`id,Ponapalt`、`title,UnsolvedBug`）
 - キャラクター（`sakura.name` / `kero.name`）: 所長たん / ばぐたん
-- 作者（`craftman` / `craftmanw`）: `MaintenanceShop/Couperin`（整備班/くーぷらん。`craftmanurl,http://ms.shillest.net/`）。`readme.txt` の「作者」は整備班
+- 作者（`craftman` / `craftmanw`）: `MaintenanceShop/Couperin`（整備班/くーぷらん。`craftmanurl,https://github.com/ponapalt/ponapalt-ghost`。以前は `http://ms.shillest.net/`）。`readme.txt` の「作者」は整備班
 - 配布先・ネットワーク更新の URL（`homeurl`）: `https://ponadocs.shillest.net/ponapalt-ghost/`（GitHub Pages。ゴースト本体）、`https://ponadocs.shillest.net/ponapalt-ghost/niseSSP_verHa/`（同梱バルーン。`niseSSP_verHa/descript.txt`）。`ghost/master/descript.txt` の `homeurl` と、`ghost/master/yaya_homeurl.txt` の `On_homeurl` の 2 か所をそろえる。以前は `http://ms.shillest.net/housekeeper/couperin/ponapalt/`（`On_homeurl`。`descript.txt` の `updateurl,http://ms.shillest.net/ghost/ponapalt/` は仕様に無いキーで、効いていなかった）。配布の仕組みは「独自のルール」の「配布」を見る
 - 元にしたテンプレートやゴースト: 汎用 SHIORI コアシステム「文」（umeici 氏。YAYA の前身 AYA）のゴーストテンプレート。ゴーストの原作者はくーぷらん氏。シェルとその設定は TJ 氏のもの。辞書の一部は、こーき氏（誕生日習得）、大盛林らいす氏（期日関係の関数、挨拶）、Ponapalt 氏（平行喋り）の作
 - バルーン: `niseSSP_verHa`（偽SSPバルーン ver.Ha。はっぷん氏。同梱。`install.txt` の `balloon.directory`）

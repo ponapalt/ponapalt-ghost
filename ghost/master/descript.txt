@@ -5,7 +5,7 @@ type,ghost
 
 craftman,MaintenanceShop/Couperin
 craftmanw,整備班/くーぷらん
-craftmanurl,http://ms.shillest.net/
+craftmanurl,https://github.com/ponapalt/ponapalt-ghost
 
 sakura.name,所長たん
 kero.name,ばぐたん
