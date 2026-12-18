@@ -3,6 +3,7 @@ readme.charset,UTF-8
 type,balloon
 name,偽SSPバルーン
 id,niseSSP_verHa
+homeurl,https://ponadocs.shillest.net/ponapalt-ghost/niseSSP_verHa/
 craftman,Happen
 craftmanw,はっぷん
 craftmanurl,http://www.iris.dti.ne.jp/~brook/happen/

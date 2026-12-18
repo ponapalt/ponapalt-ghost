@@ -9,6 +9,6 @@
 //------------------------------------------------------------------------------
 On_homeurl
 {
-	"http://ms.shillest.net/housekeeper/couperin/ponapalt/"
+	"https://ponadocs.shillest.net/ponapalt-ghost/"
 }
 

@@ -17,4 +17,4 @@ shiori,yaya.dll
 id,Ponapalt
 title,UnsolvedBug
 
-updateurl,http://ms.shillest.net/ghost/ponapalt/
+homeurl,https://ponadocs.shillest.net/ponapalt-ghost/
