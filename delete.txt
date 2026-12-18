@@ -27,3 +27,8 @@ ghost/master/ponapalt_knowledge.dic
 
 ghost/master/aya_lilith.dic
 ghost/master/aya_lilith_ex.dic
+ghost/master/messagetxt/classical-chinese.txt
+ghost/master/messagetxt/english.txt
+ghost/master/messagetxt/japanese.txt
+ghost/master/messagetxt/simplified-chinese.txt
+ghost/master/messagetxt/traditional-chinese.txt
