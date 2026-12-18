@@ -1,0 +1,11 @@
+//meta info
+type,ghost
+name,とらぶる☆ばぐとらっく
+uuid,y53TVxHuzGE3+iIKlFBncg==
+sakura.name,所長たん
+kero.name,ばぐたん
+has_terms,0
+craftman,MaintenanceShop/Couperin
+craftmanurl,http://ms.shillest.net/
+homeurl,https://ponadocs.shillest.net/ponapalt-ghost/
+languages,Japanese

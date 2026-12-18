@@ -18,3 +18,4 @@ id,Ponapalt
 title,UnsolvedBug
 
 homeurl,https://ponadocs.shillest.net/ponapalt-ghost/
+metainfo,https://ponadocs.shillest.net/ponapalt-ghost/.ukagaka/
