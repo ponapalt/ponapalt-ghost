@@ -1,3 +1,12 @@
-*	text=auto
-*.dic	text eol=lf
-*.txt	text eol=lf
+* text=auto eol=lf
+
+*.dll binary
+*.exe binary
+*.png binary
+*.ico binary
+*.pnr binary
+*.nar binary
+*.dau binary
+*.zip binary
+*.wav binary
+*.mp3 binary

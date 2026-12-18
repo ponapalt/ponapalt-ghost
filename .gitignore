@@ -1,8 +1,23 @@
-# SVN の svn:ignore から移行
+# Converted from the svn:ignore properties of the SVN working copy.
+# Each entry is anchored to the directory where the property was set (svn:ignore is not recursive).
+
+# output of scripts/build-nar.ps1 and scripts/build-site.ps1
+/build/
+
+# ghost root
 /ngm.dat
-updates2.dau
-updates.txt
+/updates2.dau
+/updates.txt
+/*.nar
+
+# ghost
 /ghost/*.nar
+
+# ghost/master
+/ghost/master/profile
 /ghost/master/*.cfg
-profile/
-Thumbs.db
+/ghost/master/updates2.dau
+
+# shell/master
+/shell/master/Thumbs.db
+/shell/master/profile
