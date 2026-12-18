@@ -1,0 +1,44 @@
+///////// 文　ゴーストテンプレート
+///////// aya.txt (設定ファイル)
+///////// copyright (C) 2002 umeici.
+
+//---- 文字コード -------------------------------------------------------
+charset.dic, Shift_JIS
+charset.output, UTF-8
+charset.file, Shift_JIS
+charset.save, UTF-8
+charset.save.old, Shift_JIS
+charset.extension, Shift_JIS
+
+//---- システム辞書 -------------------------------------------------------
+include, system_config.txt		// YAYA:設定辞書。必ず最初に指定すること。
+include, lilith_config.txt		// YAYA:設定辞書。必ず最初に指定すること。
+
+//---- ゴースト ---------------------------------------------------------------------
+dic, yaya_homeurl.txt		// ネットワーク更新辞書
+dic, ponapalt_word.dic		// 単語辞書
+dic, ponapalt_string.dic		// 文字列リソース辞書
+dic, ponapalt_aitalk.dic		// ランダムトーク辞書
+dic, ponapalt_bootend.dic	// 起動/終了トーク辞書
+dic, ponapalt_ghostchange.dic	// 切り替えトーク辞書
+dic, ponapalt_communicate.dic	// コミュニケート辞書
+dic, ponapalt_mouse.dic		// マウス入力関連辞書
+dic, ponapalt_menu.dic		// メニュー処理辞書
+dic, ponapalt_aprication.dic	// 汎用アプリケーション/どりふ/きのこ辞書
+dic, ponapalt_etc.dic		// 種々のイベント辞書
+dic, ponapalt_works.dic		// お仕事辞書
+dic, ponapalt_know_a_name.dic	// 名前入力辞書
+dic, ponapalt_timer.dic 		// タイマー処理辞書
+dic, ponapalt_birthday.dic	// 誕生日習得辞書（by　こーき氏）
+dic, ponapalt_date_function.dic	// 期日関係の関数辞書（by　大盛林らいす氏）
+dic, ponapalt_greeting.dic	// 挨拶辞書（by　大盛林らいす氏）
+dic, ponapalt_paralleltalk.dic	// 平行喋り用スクリプト（by　Ponapalt氏）
+
+//---- 実行ログ -------------------------------------------------------------------------
+// log, ayame.log		// 実行ログをayame.logに記録します。開発時には記録しておいたほうが良いです。
+
+//---- セーブファイル暗号化 -------------------------------------------------------------
+// onにするとセーブファイルを暗号化します。
+// 注意！一度onにするとoffにしてもセーブファイルを削除するまで暗号化のままになります！
+// save.encode,on
+

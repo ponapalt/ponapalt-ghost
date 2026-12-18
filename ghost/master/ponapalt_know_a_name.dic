@@ -1,0 +1,102 @@
+//---- 名前を教える -------------------------------------------------------------------
+OnInputUsername
+{
+	inputted_name = reference[0]
+	if inputted_name == ""
+	{
+		"\0\s[0]入力ミス？\w5\nもう一回、お願いします！\![open,inputbox,OnInputUsername,-1]\e"
+	}
+	else
+	{
+		"/
+		\0\s[0]よびかたは、どうするの？\n\n[half]/
+		\![*]\q[%(MENUITEM('さん')),Oninputted_name1]\n/
+		\![*]\q[%(MENUITEM('お兄ちゃん')),Oninputted_name2]\n/
+		\![*]\q[%(MENUITEM('お姉ちゃん')),Oninputted_name3]\n/
+		\![*]\q[%(MENUITEM('母さま')),Oninputted_name4]\n/
+		\![*]\q[%(MENUITEM('呼び捨てでいいよ')),Oninputted_name5]\e"
+	}
+}
+
+//ちゃん
+Oninputted_name1
+{
+	"/
+	\0\s[0]「%inputted_nameさん」でいい？\n\n[half]/
+	\![*]\q[%(MENUITEM('いいよ')),Oninputted_name1_determination]\n/
+	\![*]\q[%(MENUITEM('まちがい')),ChoiceUsernameEntry]\n/
+	\![*]\q[%(MENUITEM('やっぱりやめた')),ChoiceCancel]\e"
+}
+
+Oninputted_name1_determination
+{
+	username = "%inputted_nameさん"
+	"\0\s[5]じゃあこれから、\w5%usernameって呼ぶね。\e"
+}
+
+
+//さん
+Oninputted_name2
+{
+	"/
+	\0\s[0]「%inputted_nameお兄ちゃん」でいい？\n\n[half]/
+	\![*]\q[%(MENUITEM('いいよ')),Oninputted_name2_determination]\n/
+	\![*]\q[%(MENUITEM('まちがい')),ChoiceUsernameEntry]\n/
+	\![*]\q[%(MENUITEM('やっぱりやめた')),ChoiceCancel]\e"
+}
+
+Oninputted_name2_determination
+{
+	username = "%inputted_nameお兄ちゃん"
+	"\0\s[5]じゃあこれから、\w5%usernameって呼ぶね。\e"
+}
+
+
+//お兄さん
+Oninputted_name3
+{
+	"/
+	\0\s[0]「%inputted_nameお姉ちゃん」でいい？\n\n[half]/
+	\![*]\q[%(MENUITEM('いいよ')),Oninputted_name3_determination]\n/
+	\![*]\q[%(MENUITEM('まちがい')),ChoiceUsernameEntry]\n/
+	\![*]\q[%(MENUITEM('やっぱりやめた')),ChoiceCancel]\e"
+}
+
+Oninputted_name3_determination
+{
+	username = "%inputted_nameお姉ちゃん"
+	"\0\s[5]じゃあこれから、\w5%usernameって呼ぶね。\e"
+}
+
+//おじさま
+Oninputted_name4
+{
+	"/
+	\0\s[0]「%inputted_name母さま」でいい？\n\n[half]/
+	\![*]\q[%(MENUITEM('いいよ')),Oninputted_name4_determination]\n/
+	\![*]\q[%(MENUITEM('まちがい')),ChoiceUsernameEntry]\n/
+	\![*]\q[%(MENUITEM('やっぱりやめた')),ChoiceCancel]\e"
+}
+
+Oninputted_name4_determination
+{
+	username = "%inputted_name母さま"
+	"\0\s[5]じゃあこれから、\w5%usernameって呼ぶね。\e"
+}
+
+
+//呼び捨て
+Oninputted_name5
+{
+	"/
+	\0\s[0]「%inputted_name」でいい？\n\n[half]/
+	\![*]\q[%(MENUITEM('いいよ')),Oninputted_name5_determination]\n/
+	\![*]\q[%(MENUITEM('まちがい')),ChoiceUsernameEntry]\n/
+	\![*]\q[%(MENUITEM('やっぱりやめた')),ChoiceCancel]\e"
+}
+
+Oninputted_name5_determination
+{
+	username = "%inputted_name"
+	"\0\s[5]じゃあこれから、\w5%usernameって呼ぶね。\e"
+}

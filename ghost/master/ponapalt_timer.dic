@@ -1,0 +1,46 @@
+//---- タイマー -------------------------------------------------------------------
+ChoiceTimer
+{
+	"\0\s[5]\![raise,OnStopMusic]時間が来たら、お知らせします。\n\n[half]\w5\1\s[10]おおざっぱだけどね。\w5\0/
+	\![*]\q[%(MENUITEM('1分タイマー')),OnTimer1minute]\n/
+	\![*]\q[%(MENUITEM('3分タイマー')),OnTimer3minute]\n/
+	\![*]\q[%(MENUITEM('5分タイマー')),OnTimer5minute]\n/
+	\![*]\q[%(MENUITEM('なんでもない')),ChoiceCancel]\e"
+}
+
+OnTimer1minute
+{
+	Timerminute = 60
+	Timermode = 1
+	Startingtime = systemuptime
+	"\0\s[0]えーと、1分だね。\w9\w9\s[5]わかりましたっ。\e"
+}
+
+OnTimer3minute
+{
+	Timerminute = 180
+	Timermode = 1
+	Startingtime = systemuptime
+	"\0\s[0]えーと、3分だね。\w9\w9\s[5]わかりました。\e"
+}
+
+OnTimer5minute
+{
+	Timerminute = 300
+	Timermode = 1
+	Startingtime = systemuptime
+	"\0\s[0]えーと、5分だね。\w9\w9\s[5]わかりました。\e"
+}
+
+
+//タイマー処理
+OnTimercount
+{
+	Endtime = systemuptime - Startingtime
+	if Endtime >= Timerminute
+	{
+		Timermode = 0
+		FUNCTIONEX("saori/mciaudior.dll", "load", "mp3/ChaimG@16.wav")
+		"\0\t\![raise,OnPlayMusic]\s[5]はい、時間だよー！\e"
+	}
+}

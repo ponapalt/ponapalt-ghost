@@ -1,0 +1,119 @@
+///////// 文　ゴーストテンプレート
+///////// 文字列リソース辞書
+///////// copyright (C) 2002 umeici.
+
+//**** 文字列リソース *******************************************************************
+
+//---- ユーザー名 -----------------------------------------------------------------------
+On_username
+{
+	username
+}
+
+//---- お気に入りメニュー変換 -------------------------------------------
+LinkMenuConvert
+{
+	_text = ''
+	_data = IARRAY
+	for _i = 0 ; _i < _argc ; _i++ {
+		_data = (RE_SPLIT(_argv[_i],'\s*\|\s*'),'','') //ダミー
+		_text += "%(_data[0])%(CHR(1))%(_data[1])%(CHR(1))%(_data[2])%(CHR(1))%(CHR(2))"
+	}
+	_text;
+}
+
+//---- ポータルサイトのボタンキャプション -----------------------------------------------
+On_portalrootbutton.caption
+{
+	"SSP"
+}
+
+//---- ポータルサイトのリスト -----------------------------------------------------------
+ポータルサイト : array
+{
+	'SSP BUGTRAQ            | http://ssp.shillest.net/                        | '
+	'-                      |                                                 | '
+	'文(YAYA)               | http://ms.shillest.net/yaya.xhtml               | '
+	'はっぷんずげ～と       | http://happen.kotonet.com/                      | '
+	'ますたーシェル         | http://sakura.nanika.jp/sstpviewer/             | '
+	'ボクを描いてくれた人   | http://www.geocities.jp/mid_r12/                | '
+	'でばっくどろっぷ       | http://kurobanetatuya.hp.infoseek.co.jp/        | '
+	'-                      |                                                 | '
+	'実家                   | http://ms.shillest.net/                         | '
+}
+
+//---- 本体側おすすめサイトのボタンキャプション -----------------------------------------
+On_recommendrootbutton.caption
+{
+	"オライリー"
+	"デザインパターン"
+	"Effective SSP"
+	"Design and Evolution of SSP"
+	"SSP Primer"
+}
+
+//---- 本体側おすすめサイトのリスト -----------------------------------------------------
+
+おすすめ0 : array
+{
+	'CROW                   | http://crow.aqrs.jp/                            | '
+	'うさださくら           | http://usada.sakura.vg/                         | '
+	'偽林檎                 | http://ccm.sherry.jp/                           | '
+	'ninix-aya              | http://ninix-aya.sourceforge.jp/                | '
+	'-                      |                                                 | '
+	'Marble Note            | http://marble.tarenari.jp/                      | '
+	'GHOST TOWN             | http://ghosttown.mikage.jp/                     | '
+	'何かゴーストセンター   | http://ngc.aqrs.jp/                             | '
+	'Disc-2                 | http://disc2.s56.xrea.com/                      | '
+	'ZIDAN                  | http://zidan.yh.land.to/                        | '
+	'-                      |                                                 | '
+	'CROW・SSPリファレンス  | http://crow.aqrs.jp/reference/all/              | '
+	'Notify List            | http://poro.sakura.vg/notify/                   | '
+	'伺か開発情報検索       | http://ukadev.shillest.net/                     | '
+}
+
+//---- kero側おすすめサイトのボタンキャプション -----------------------------------------
+On_kero.recommendbuttoncaption
+{
+	"ばぐたんメモ"
+}
+
+//---- kero側おすすめサイトのリスト -----------------------------------------------------
+
+おすすめ1 : array
+{
+	'効果的にバグを報告するには | http://www.unixuser.org/%7Eueno/bugs-ja.html | '
+	'バグ報告ガイドライン   | http://www.mozilla-japan.org/quality/bug-writing-guidelines.html | '
+	'-                      |                                                 | '
+	'デジタル用語辞典       | http://yougo.ascii24.com/gh/                    | '
+	'IT用語辞典             | http://e-words.jp/                              | '
+}
+
+//---- ネットワーク更新ボタンのキャプション ---------------------------------------------
+On_updatebutton.caption
+{
+	"デバッグ"
+	"最適化"
+	"コード見直し"
+}
+
+//---- readmeボタンのキャプション -------------------------------------------------------
+On_readmebuttoncaption
+{
+	"read me..."
+}
+
+//---- 消滅指示ボタンのキャプション -----------------------------------------------------
+On_vanishbutton.caption
+{
+	"エンバグ"
+	"ケアレスミス"
+}
+
+//---- 消滅指示ボタン表示切り替え -------------------------------------------------------
+On_vanishbuttonvisible
+{
+	//---- "0"で非表示、それ以外で表示
+	"1"
+}
+

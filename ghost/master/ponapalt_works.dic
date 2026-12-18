@@ -1,0 +1,45 @@
+///////// お仕事
+
+Choiceworks
+{
+	"\0\s[0]今のボクが出来ることって、これくらいかな。\_q\n\n/
+	\![*]\q[%(MENUITEM('名前を覚える')),ChoiceUsernameEntry]\n/
+	\![*]\q[%(MENUITEM('誕生日を覚える')),ChoiceBirthdayEntry]\n/
+	\![*]\q[%(MENUITEM('ごみ箱の片付け')),ChoiceGarbagecan]\n/
+	\![*]\q[%(MENUITEM('ベースウェアの設定')),ChoiceConfigurationDialog]\n/
+	\![*]\q[%(MENUITEM('タイマー')),ChoiceTimer]\n"
+	--
+	MenuFooter
+}
+
+
+//---- 名前を覚える -----------------------------------------------------------
+ChoiceUsernameEntry
+{
+	"\0\s[5]改めて、お名前教えてくれますか？\![open,inputbox,OnInputUsername,-1]\e"
+}
+
+//---- 誕生日を覚える -----------------------------------------------------------
+ChoiceBirthdayEntry
+{
+	"\0\s[0]お誕生日、教えていただけますか？\n\n\w9\w9\1\s[10]YYYYMMDDとか、ＹＹＹＹ年ＭＭ月ＤＤ日とか、\nYYYY/MM/DDあたりで入力して下さい。\nいい事あるかもしれませんよ。\w9\w9\0\s[5]よろしくお願いします。\![open,inputbox,OnInputBirthday,-1]\e"
+}
+
+
+//---- ごみ箱を空にする -----------------------------------------------------------
+ChoiceGarbagecan
+{
+	"\0\t\s[6]えーっと、こうかな？\n\n\![raise,OnGarbagecanEmpty]\1げっ！\n\n\s[15]\w9\w9\s[-1]\0\s[5]はいっ、終わりー。\w5\n\s[2]あ、あれ？　%keroname？\n\n\w9\w9\w9\1ふー。\w9\w9\s[19]巻き添えにされかけたよ。\w9\w9\0\s[8]ごめん、ごめん。\e"
+}
+
+OnGarbagecanEmpty
+{
+	_gomi = FUNCTIONEX("saori/gomi.dll", "-f")
+}
+
+//---- ベースウェアの設定 -----------------------------------------------------------
+ChoiceConfigurationDialog
+{
+	"\1\b[-1]\![open,configurationdialog]\e"
+}
+

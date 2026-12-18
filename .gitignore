@@ -1,0 +1,8 @@
+# SVN の svn:ignore から移行
+/ngm.dat
+updates2.dau
+updates.txt
+/ghost/*.nar
+/ghost/master/*.cfg
+profile/
+Thumbs.db

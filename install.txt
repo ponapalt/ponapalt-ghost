@@ -1,0 +1,5 @@
+charset, Shift_JIS
+type,ghost
+name,‚Æ‚ç‚Ô‚é™‚Î‚®‚Æ‚ç‚Á‚­
+directory,ponapalt
+balloon.directory,niseSSP_verHa
