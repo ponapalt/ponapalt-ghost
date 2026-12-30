@@ -41,6 +41,9 @@ yaya_variable.cfg
 /.agents/
 /build/
 
+# introduction page of GitHub Pages (build-site.ps1 copies it into the site)
+/site/
+
 # files of the repository (git, editor, GitHub); the nar does not need them
 /.github/
 /.gitignore

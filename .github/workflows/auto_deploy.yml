@@ -57,11 +57,10 @@ jobs:
         # also distributed alone, so its own nar is made here. build-nar.ps1 only takes the root of a ghost, so
         # git archive writes the tracked files of the folder as a zip, with its install.txt at the top.
         # It goes next to ponapalt.nar and is published on Pages and on Releases like it.
+        # The introduction page (site/index.html) links to both.
         shell: bash
         run: |
           git archive --format=zip -o build/site/niseSSP_verHa.nar HEAD:niseSSP_verHa
-          # the plain index.html of build-site.ps1 only links ponapalt.nar
-          printf '<p><a href="niseSSP_verHa.nar">niseSSP_verHa.nar</a></p>\n' >> build/site/index.html
 
       # The same nars are also put on GitHub Releases (see the release job)
       - name: keep the nars for the release

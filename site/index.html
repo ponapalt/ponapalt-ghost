@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>とらぶる☆ばぐとらっく</title>
+<meta name="description" content="よくバグる天使の所長たんと、いたずら好きな悪魔のばぐたん。デスクトップに住む「伺か」のゴーストです。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="とらぶる☆ばぐとらっく">
+<meta property="og:description" content="よくバグる天使の所長たんと、いたずら好きな悪魔のばぐたん。デスクトップに住む「伺か」のゴーストです。">
+<meta property="og:url" content="https://ponadocs.shillest.net/ponapalt-ghost/">
+<meta property="og:image" content="https://ponadocs.shillest.net/ponapalt-ghost/thumbnail.png">
+<link rel="icon" href="ghost/master/icon.ico">
+<style>
+:root {
+  color-scheme: light;
+  --ink: #23231f;
+  --sub: #55564c;
+  --floor: #dcefa8;
+  --line: #b9cf7c;
+  --orange: #f58a2c;
+  --link: #4a43b8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font: 1rem/1.8 "Hiragino Maru Gothic ProN", "BIZ UDPGothic", "Yu Gothic UI", Meiryo, sans-serif;
+}
+a { color: var(--link); text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+h1, h2, h3, p, ul, ol, dl, dd { margin: 0; }
+h1, h2, h3 { line-height: 1.35; word-break: keep-all; overflow-wrap: anywhere; }
+
+header { padding: 2.5rem 1.25rem 2rem; text-align: center; }
+h1 { font-size: clamp(1.75rem, 6vw, 3.25rem); }
+header p { margin-top: .75rem; color: var(--sub); }
+
+/* 立ち絵の二人は、デスクトップと同じ並び(左がばぐたん、右が所長たん) */
+.stage {
+  background: linear-gradient(#fff 0 calc(100% - 4rem), var(--floor) calc(100% - 4rem));
+  border-bottom: 2px solid var(--ink);
+}
+.stage-inner {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr) 280px;
+  gap: 1rem;
+  align-items: end;
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+.stage img { display: block; max-width: 100%; height: auto; }
+.talk { align-self: center; display: grid; gap: .75rem; padding: 0; list-style: none; }
+.talk li {
+  width: fit-content;
+  max-width: 100%;
+  padding: .5rem 1rem;
+  border: 2px solid var(--ink);
+  border-radius: 1rem;
+  background: #fff;
+}
+.talk .bug { border-bottom-left-radius: 0; }
+.talk .boss { justify-self: end; border-bottom-right-radius: 0; background: #ffffe0; }
+.who { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+.get { padding: 2rem 1.25rem; text-align: center; }
+.button {
+  display: inline-block;
+  padding: .75rem 2rem;
+  border: 2px solid var(--ink);
+  border-radius: .75rem;
+  background: var(--orange);
+  color: var(--ink);
+  font-size: 1.125rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+.button:hover { background: #ffa450; }
+.get p { margin-top: .75rem; color: var(--sub); font-size: .9375rem; }
+
+main { max-width: 44rem; margin: 0 auto; padding: 1rem 1.25rem 3rem; }
+section { padding-top: 2.5rem; }
+h2 { margin-bottom: .75rem; font-size: 1.5rem; }
+.cast { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.cast h3 { font-size: 1.125rem; }
+main ul, main ol { padding-left: 1.5rem; }
+main li + li { margin-top: .375rem; }
+main section > p + p, main ol + p { margin-top: .75rem; }
+.credits { display: grid; grid-template-columns: max-content 1fr; gap: .25rem 1.5rem; margin-bottom: 1rem; }
+.credits dt { color: var(--sub); }
+
+footer { padding: 1.25rem; border-top: 1px solid var(--line); text-align: center; font-size: .875rem; color: var(--sub); }
+
+@media (max-width: 800px) {
+  .stage-inner { grid-template-columns: 6fr 7fr; gap: 1.5rem .5rem; max-width: 32rem; }
+  .talk { grid-column: 1 / -1; order: -1; }
+}
+@media (max-width: 480px) {
+  .cast { grid-template-columns: 1fr; gap: 1.25rem; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>とらぶる☆<wbr>ばぐとらっく</h1>
+  <p>デスクトップに住む「伺か」のゴーストです。</p>
+</header>
+
+<div class="stage">
+  <div class="stage-inner">
+    <img src=".ukagaka/preview/kero.png" width="240" height="360" alt="ばぐたん。触角とコウモリの羽がある黒髪の悪魔で、槍を持っている">
+    <ul class="talk">
+      <li class="boss"><span class="who">所長たん：</span>得意技はエンバグです！</li>
+      <li class="bug"><span class="who">ばぐたん：</span>威張って言うことなの？</li>
+      <li class="boss"><span class="who">所長たん：</span>弱点はデバッグです！</li>
+      <li class="bug"><span class="who">ばぐたん：</span>だめじゃん。</li>
+    </ul>
+    <img src=".ukagaka/preview/sakura.png" width="280" height="420" alt="所長たん。頭に輪が浮かぶ天使で、垂れ耳の帽子と白衣を身に着けている">
+  </div>
+</div>
+
+<div class="get">
+  <a class="button" href="ponapalt.nar">ゴーストをダウンロード</a>
+  <p>ponapalt.nar（専用バルーン同梱、フリーウェア）</p>
+</div>
+
+<main>
+  <section>
+    <h2>ばぐとら事務所の二人</h2>
+    <div class="cast">
+      <div>
+        <h3>所長たん</h3>
+        <p>天使。ばぐとら事務所の所長で、ゴースト達の面倒を見る立場。よくバグる。ちょっと変。</p>
+      </div>
+      <div>
+        <h3>ばぐたん</h3>
+        <p>悪魔。いたずら好き。昔はともかく、今じゃ所長たんと腐れ縁。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>できること</h2>
+    <ul>
+      <li>バグとエンバグの絶えない毎日を、二人でおしゃべりします。</li>
+      <li>画像ファイルをドラッグ＆ドロップすると、デスクトップの壁紙にします。</li>
+      <li>音楽ファイルをドラッグ＆ドロップすると、再生します。</li>
+      <li>あなたの名前と誕生日を覚えます。タイマーとごみ箱の片付けも頼めます。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>入れ方</h2>
+    <ol>
+      <li>Windows に <a href="https://ssp.shillest.net/">SSP</a> の最新版を入れて、起動します。</li>
+      <li>ダウンロードした ponapalt.nar を、表示されているキャラクターにドラッグ＆ドロップします。</li>
+      <li>SSP の右クリックメニューから、ゴーストを「とらぶる☆ばぐとらっく」に切り替えます。</li>
+    </ol>
+    <p>一度入れれば、次からはネットワーク更新で新しくできます。</p>
+    <p>バルーンだけ欲しい方は <a href="niseSSP_verHa.nar">偽SSPバルーン ver.Ha</a>（niseSSP_verHa.nar）をどうぞ。</p>
+  </section>
+
+  <section>
+    <h2>作った人と利用条件</h2>
+    <dl class="credits">
+      <dt>ゴースト</dt><dd>整備班（原作：くーぷらん）</dd>
+      <dt>シェル</dt><dd>TJ</dd>
+      <dt>バルーン</dt><dd>はっぷん</dd>
+      <dt>メニュー画像</dt><dd>一二戻</dd>
+    </dl>
+    <p>2次創作やスクリーンショットの掲載は自由です。転載については、事前にご相談ください。詳しくは <a href="readme.txt">readme.txt</a> と<a href="niseSSP_verHa/readme.txt">バルーンの readme.txt</a> をご覧ください。</p>
+  </section>
+</main>
+
+<footer><a href="https://github.com/ponapalt/ponapalt-ghost">GitHub リポジトリ</a></footer>
+</body>
+</html>
