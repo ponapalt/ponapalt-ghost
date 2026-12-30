@@ -7,7 +7,7 @@
 
 - 名前（`ghost/master/descript.txt` の `name`）: `とらぶる☆ばぐとらっく`（英題 Trouble BUGTRAQ。`id,Ponapalt`、`title,UnsolvedBug`）
 - キャラクター（`sakura.name` / `kero.name`）: 所長たん / ばぐたん
-- 作者（`craftman` / `craftmanw`）: `MaintenanceShop/Couperin`（整備班/くーぷらん。`craftmanurl,https://github.com/ponapalt/ponapalt-ghost`。以前は `http://ms.shillest.net/`）。`readme.txt` の「作者」は整備班
+- 作者（`craftman` / `craftmanw`）: `MaintenanceShop/Couperin`（整備班/くーぷらん。`craftmanurl,https://ponadocs.shillest.net/ponapalt-ghost/`（公開ページ）。`ghost/master/descript.txt` と `.ukagaka/descript.txt` の 2 か所をそろえる。以前は `http://ms.shillest.net/`、その後 `https://github.com/ponapalt/ponapalt-ghost`）。`readme.txt` の「作者」は整備班
 - 配布先・ネットワーク更新の URL（`homeurl`）: `https://ponadocs.shillest.net/ponapalt-ghost/`（GitHub Pages。ゴースト本体）、`https://ponadocs.shillest.net/ponapalt-ghost/niseSSP_verHa/`（同梱バルーン。`niseSSP_verHa/descript.txt`）。`ghost/master/descript.txt` の `homeurl` と、`ghost/master/yaya_homeurl.txt` の `On_homeurl` の 2 か所をそろえる。以前は `http://ms.shillest.net/housekeeper/couperin/ponapalt/`（`On_homeurl`。`descript.txt` の `updateurl,http://ms.shillest.net/ghost/ponapalt/` は仕様に無いキーで、効いていなかった）。配布の仕組みは「独自のルール」の「配布」を見る
 - 元にしたテンプレートやゴースト: 汎用 SHIORI コアシステム「文」（umeici 氏。YAYA の前身 AYA）のゴーストテンプレート。ゴーストの原作者はくーぷらん氏。シェルとその設定は TJ 氏のもの。辞書の一部は、こーき氏（誕生日習得）、大盛林らいす氏（期日関係の関数、挨拶）、Ponapalt 氏（平行喋り）の作
 - バルーン: `niseSSP_verHa`（偽SSPバルーン ver.Ha。はっぷん氏。同梱。`install.txt` の `balloon.directory`）
@@ -19,7 +19,7 @@
 
 - ゴースト（辞書）の著作権は整備班。2 次創作やスクリーンショットの掲載はすべて自由。使用による損害の責任は負わない（`readme.txt`）
 - シェル `shell/master` の作者は `TJ`（`descript.txt` の `craftman`）。著作権は TJ 氏にある。シェルの画像を扱う作業の前に、`readme.txt` の「謝辞」と、TJ 氏のページ（http://seriko.nanika.jp/sstpviewer/）の条件を確かめる
-- オーナードローメニュー（`shell/master/menu_*.png`）の画像は、`readme.txt` に一二戻氏が描き、使用を許可したとある。著作権者は、同じ `readme.txt` にうぃん氏と書かれている
+- オーナードローメニュー（`shell/master/menu_*.png`）の画像は、一二戻氏の絵をうぃん氏が加工したもの（作者に確認済み）。`readme.txt` には、一二戻氏が使用を許可したことと、著作権がうぃん氏にあることが書かれている
 - バルーン `niseSSP_verHa` の作者ははっぷん氏
 - 音素材は「WEB WAVE LIB」からお借りしている（`readme.txt` の記述。ghost/master/mp3/ChaimG@16.wav がそれに当たるかは未確認）
 - システム辞書 `ghost/master/system`（yaya-dic）は上流の `YAYA-shiori/yaya-dic`。上記とは別のライセンス（同フォルダの `LICENSE`）

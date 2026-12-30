@@ -6,7 +6,7 @@ sakura.name,所長たん
 kero.name,ばぐたん
 has_terms,0
 craftman,[SSPBT/GL06]MaintenanceShop/Couperin
-craftmanurl,https://github.com/ponapalt/ponapalt-ghost
+craftmanurl,https://ponadocs.shillest.net/ponapalt-ghost/
 homeurl,https://ponadocs.shillest.net/ponapalt-ghost/
 languages,Japanese
 tags,all-ages,original,non-human,comedy,fantasy
